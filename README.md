@@ -135,7 +135,7 @@ screenshots/
 **Sanath B G**
 
 - GitHub: https://github.com/sanathbg
-- LinkedIn: *(Add your LinkedIn profile)*
+- LinkedIn: (https://www.linkedin.com/in/sanathbg/)
 
 ---
 
